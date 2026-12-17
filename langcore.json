@@ -1,0 +1,10 @@
+{
+  "schema": 1,
+  "name": "Delta Live2D Character Package",
+  "characters": [
+    {
+      "id": "delta",
+      "pack": "characters/delta/pack.json"
+    }
+  ]
+}

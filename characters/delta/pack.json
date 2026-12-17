@@ -1,0 +1,63 @@
+{
+  "schema": 1,
+  "id": "delta",
+  "creator": {
+    "name": "Delta Creator",
+    "url": "https://github.com/Misakago/langcore-live2d-studio"
+  },
+  "order": 100,
+  "accent": "#60A5FA",
+  "assetBase": ".",
+  "rig": "rig.json",
+  "avatar": {
+    "candidates": [
+      "avatar.png",
+      "parts/face_base.png"
+    ],
+    "badgeStyle": "portrait"
+  },
+  "render": {
+    "bangsShadow": {
+      "alpha": 0.1,
+      "offsetY": 6
+    }
+  },
+  "license": "CC-BY-NC-ND-4.0",
+  "i18n": {
+    "zh-CN": {
+      "name": "Delta",
+      "studioTitle": "Delta Studio",
+      "tagline": "蓝白卫衣与三角发卡 · 31 部件",
+      "featureHint": "双层挑染长发、呆毛弹性物理、AIUEO 口型与闭眼眨眼",
+      "keywords": "delta 德尔塔 卫衣 耳机 三角发卡 蓝挑染 换角色 switch character"
+    },
+    "zh-TW": {
+      "name": "Delta",
+      "studioTitle": "Delta Studio",
+      "tagline": "藍白衛衣與三角髮夾 · 31 部件",
+      "featureHint": "雙層挑染長髮、呆毛彈性物理、AIUEO 口型與閉眼眨眼",
+      "keywords": "delta 德爾塔 衛衣 耳機 三角髮夾 藍挑染 換角色 switch character"
+    },
+    "en": {
+      "name": "Delta",
+      "studioTitle": "Delta Studio",
+      "tagline": "Sky-Blue Hoodie & Delta Hairpin · 31 Parts",
+      "featureHint": "Two-tone wavy hair, bouncy ahoge, AIUEO lip-sync & blink",
+      "keywords": "delta hoodie headphones hairpin blue hair anime switch character"
+    },
+    "ja": {
+      "name": "Delta",
+      "studioTitle": "Delta Studio",
+      "tagline": "水色パーカー＆三角ピン · 31パーツ",
+      "featureHint": "インナーカラーロング、アホ毛物理、AIUEOリップシンク＆まばたき",
+      "keywords": "delta デルタ パーカー ヘッドホン ヘアピン キャラ切替"
+    },
+    "ko": {
+      "name": "Delta",
+      "studioTitle": "Delta Studio",
+      "tagline": "하늘색 후디 & 델타 헤어핀 · 31파츠",
+      "featureHint": "투톤 웨이브 헤어, 아호게 물리, AIUEO 립싱크 및 눈 깜빡임",
+      "keywords": "delta 델타 후디 헤드폰 헤어핀 캐릭터 전환"
+    }
+  }
+}
